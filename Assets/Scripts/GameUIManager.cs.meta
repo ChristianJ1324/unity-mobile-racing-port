@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: f0b81189bd407fd419094fa10a92f70d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_RaceManager: {instanceID: 0}
+  - m_PlayerCar: {instanceID: 0}
+  - m_TextDisplay: {instanceID: 0}
+  - m_LapTimeDisplay: {instanceID: 0}
+  - m_BestLapTimeDisplay: {instanceID: 0}
+  - m_LapDisplay: {instanceID: 0}
+  - m_CheckpointDisplay: {instanceID: 0}
+  - m_SpeedDisplay: {instanceID: 0}
+  - m_TrackProgressFill: {instanceID: 0}
+  - m_TrackProgressCarIndicator: {instanceID: 0}
+  - m_SpeedometerNeedle: {instanceID: 0}
+  - m_RaceEventRoot: {instanceID: 0}
+  - m_RaceEventText: {instanceID: 0}
+  - m_RaceEventDivider: {instanceID: 0}
+  - m_StartLightOffSprite: {instanceID: 0}
+  - m_StartLightRedSprite: {instanceID: 0}
+  - m_StartLightGreenSprite: {instanceID: 0}
+  - m_CheckpointPulseTarget: {instanceID: 0}
+  - m_CheckpointScreenPulse: {instanceID: 0}
+  - m_PauseMenuRoot: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
